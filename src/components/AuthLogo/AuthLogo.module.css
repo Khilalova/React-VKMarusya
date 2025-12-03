@@ -1,0 +1,35 @@
+.logo {
+  display: flex;
+  align-items: center;
+  background-color: white;
+}
+
+.logoText {
+  padding-left: 12px;
+  color: black;
+  background-color: white;
+}
+
+.button {
+  border-width: 0px;
+  font-size: 24px;
+}
+
+.img {
+  width: 32px;
+  height: 32px;
+  background-color: white;
+}
+
+@media (max-width: 375px) {
+  .logoText {
+    font-size: 18px;
+    font-weight: 600;
+    padding-left: 6px;
+  }
+
+  .img {
+    width: 27px;
+    height: 27px;
+  }
+}

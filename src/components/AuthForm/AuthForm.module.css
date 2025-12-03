@@ -1,0 +1,28 @@
+.button {
+  background-color: #282828;
+  border-width: 0px;
+  font-size: 24px;
+}
+
+.wrapAuth {
+  display: flex;
+} 
+.profileIcon {
+  display: none;
+}
+
+@media(max-width: 375px) {
+  .profileIcon {
+    position: absolute;
+    display: block;
+    width: 20px;
+    height: 20px;
+    right: 0;
+    top: 25px;
+  }
+
+  .button {
+    display: none;
+  }
+
+}

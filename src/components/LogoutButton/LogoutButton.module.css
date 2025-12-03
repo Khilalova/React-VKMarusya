@@ -1,0 +1,46 @@
+.button {
+  background-color: #282828;
+  border-width: 0px;
+  font-size: 24px;
+}
+
+.userBtn {
+  display: flex;
+}
+
+.logoutButton {
+  background-color: #4390e9;
+  border-radius: 28px;
+  font-size: 18px;
+  font-weight: 700;
+  padding: 16px 48px;
+  border: none;
+}
+
+.profileIcon {
+  display: none;
+}
+
+@media (max-width: 375px) {
+  .button {
+    display: none;
+  }
+
+  .profileIcon {
+    position: absolute;
+    display: block;
+    width: 20px;
+    height: 20px;
+    right: 0;
+    top: 25px;
+  }
+
+  .userBtn {
+    margin-left: auto;
+    margin-left: 24px;
+  }
+
+  .logoutButton {
+    padding: 16px 84px;
+  }
+}

@@ -1,0 +1,240 @@
+.container {
+  width: 1310px;
+  padding: 0px 15px;
+  margin: 0 auto;
+}
+
+.movie {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 120px;
+}
+
+.movieInfo {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.moviePic {
+  width: 100%;
+  max-height: 552px;
+  object-fit: cover;
+}
+
+.movieDetails {
+  display: flex;
+  align-items: center;
+  gap: 16px
+}
+
+
+.movieRating {
+  display: flex;
+  align-items: center;
+  padding: 2px 6px;
+  border-radius: 16px;
+  font-size: 14px;
+  gap: 4px;
+}
+
+.movieGreenRating {
+  background-color: #308E21;
+
+}
+
+.movieYellowRating {
+  background-color: #A59400;
+}
+
+.details {
+  opacity: 70%;
+  font-size: 18px;
+}
+
+.movieName {
+  font-size: 48px;
+  font-weight: 700;
+}
+
+.movieTitle {
+  opacity: 70%;
+  font-size: 24px;
+  font-weight: 400;
+}
+
+.movieButtons {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+}
+
+.movieBtn {
+  border-radius: 28px;
+  font-size: 18px;
+  border-width: 0px;
+  background-color: #393B3C;
+}
+
+.btnTrailer {
+  border-width: 0px;
+  border-radius: 28px;
+  font-size: 18px;
+  background-color: #67A5EB;
+  padding: 16px 48px;
+}
+
+.btnDesc {
+  padding: 16px 48px;
+}
+
+.btnReact {
+  display: flex;
+  align-items: center;
+  padding: 16px 25px;
+}
+
+.movieTouch {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.aboutTitle {
+  font-weight: 700;
+  font-size: 40px;
+  margin-bottom: 64px;
+}
+
+.cardInfoItem {
+  display: flex;
+  width: 50%;
+  justify-content: space-between;
+}
+
+.cardInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.dashedLine {
+  height: 2px;
+  /* Adjust height as needed */
+  background-color: #fff;
+  /* Adjust color as needed */
+  width: 100%;
+  margin: 0 10px;
+  /* Adjust margin as needed */
+  border-bottom: 2px dashed #fff;
+  transform: translateY(11px);
+}
+
+.cardText {
+  white-space: nowrap;
+}
+
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  /* Полупрозрачный фон */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  /* Чтобы модальное окно было выше остальных элементов */
+}
+
+.modalContent {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  position: relative;
+}
+
+.closeModal {
+  position: absolute;
+  top: 0px;
+  right: -50px;
+  font-size: 24px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  background-color: white;
+  border-radius: 24px;
+}
+
+@media(max-width: 375px) {
+  .container {
+    width: 375px;
+  }
+
+  .movie {
+    margin-bottom: 32px;
+  }
+
+  .movieTouch {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .movieInfo {
+    order: 2;
+    width: 100%;
+  }
+
+  .movieName {
+    font-size: 24px;
+  }
+
+  .moviePic {
+    border-radius: 16px;
+  }
+
+  .details {
+    font-size: 14px;
+  }
+
+  .movieTitle {
+    font-size: 18px;
+  }
+
+  .btnTrailer {
+    padding: 16px 88px;
+    font-weight: 700;
+  }
+
+  .aboutTitle {
+    font-size: 24px;
+    margin-bottom: 40px;
+  }
+
+  .dashedLine {
+    display: none;
+  }
+
+  .cardInfoItem {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .cardText {
+    font-size: 14px;
+    font-weight: 400;
+  }
+
+  .cardTextMobile {
+    opacity: 50%;
+  }
+}

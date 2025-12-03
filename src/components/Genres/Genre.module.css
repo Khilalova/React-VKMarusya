@@ -1,0 +1,188 @@
+.container {
+  width: 1310px;
+  padding: 0px 15px;
+  margin: 0 auto;
+}
+
+.genreBtn {
+  padding-bottom: 120px;
+}
+
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.item {
+  position: relative;
+}
+
+.imgMovie {
+  object-fit: cover;
+  width: 200px;
+  height: 336px;
+  border-radius: 16px;
+}
+
+.button {
+  display: flex;
+  justify-content: center;
+  margin: 0 auto;
+  margin-top: 64px;
+  color: white;
+  padding: 16px 48px;
+  background-color: #4390e9;
+  border-radius: 28px;
+  font-weight: 700;
+  font-size: 18px;
+  border: none;
+}
+
+.genreTitle {
+  margin-bottom: 64px;
+  font-weight: 700;
+  font-size: 40px;
+}
+
+.title {
+  position: relative;
+  margin-bottom: 64px;
+  font-weight: 700;
+  font-size: 40px;
+  padding-left: 35px;
+}
+
+.imgArr {
+  position: absolute;
+  left: 0;
+  top: 15px;
+  width: 11px;
+}
+
+.btnGenre {
+  align-items: end;
+  color: white;
+  background-color: black;
+  border: 0;
+  font-weight: 700;
+  font-size: 24px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 22px 0;
+  border-bottom-right-radius: 24px;
+  border-bottom-left-radius: 24px;
+}
+
+.genreBtnList {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.genreWrap {
+  width: 290px;
+}
+
+.genreImg {
+  width: 290px;
+  height: 220px;
+  object-fit:cover;
+  border-top-left-radius: 24px;
+  border-top-right-radius: 24px;
+}
+
+.genreList {
+  padding-bottom: 160px;
+}
+
+.buttonMobile {
+  display: none;
+}
+
+.linkMovieMobile {
+  display: none;
+}
+
+@media (max-width: 375px) {
+  .container {
+    width: 375px;
+  }
+  .button {
+    display: none;
+  }
+  .item {
+    display: none;
+  }
+
+  .linkMovie {
+    display: none;
+  }
+
+  .linkMovieMobile {
+    display: block;
+  }
+
+  .genreList {
+    padding-bottom: 32px;
+  }
+
+  .genreBtn {
+    padding-bottom: 32px;
+  }
+
+  .genreTitle {
+    font-size: 24px;
+    margin-bottom: 40px;
+  }
+
+  .genreBtnList {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .genreWrap {
+    width: 335px;
+  }
+
+  .genreImg {
+    width: 335px;
+  }
+
+  .title {
+    font-size: 24px;
+    padding-left: 27px;
+    margin-bottom: 40px;
+
+  }
+  
+  .imgArr {
+    top: 4px;
+  } 
+
+  .list {
+    flex-direction: column;
+  }
+
+  .imgMovie {
+    width: 344px;
+    height: 502px;
+  }
+
+  .buttonMobile {
+    display: flex;
+    justify-content: center;
+    margin: 0 auto;
+    margin-top: 64px;
+    color: white;
+    padding: 16px 48px;
+    background-color: #4390e9;
+    border-radius: 28px;
+    font-weight: 700;
+    font-size: 18px;
+    border: none;
+    width: 100%;
+  }
+}

@@ -1,0 +1,23 @@
+.container {
+  width: 1310px;
+  padding: 0px 15px;
+  margin: 0 auto;
+}
+
+.footer {
+  padding: 42px 0;
+}
+
+.listIcon {
+  display: flex;
+  justify-content: flex-end;
+  display: flex;
+  gap: 24px;
+}
+
+@media(max-width: 375px) {
+  .listIcon {
+    justify-content: flex-start;
+    padding: 0px 15px;
+  }
+}
